@@ -6,7 +6,7 @@ The size of the regional council is 1 plus the cube root of the voting populatio
 
 # Countries
 
-Country parliaments have two chambers.  The senate is elected by the regional councils and the legislative council is directly elected.  The size of each chamber is one tenth of the cube root of the voting population.  The senator with highest voting power becomes the president. The member of legislative council with highest voting power becomes the prime minister.
+Country parliaments have two chambers.  The senate is elected by the regional councils and the legislative council is directly elected.  The size of each chamber is one tenth of the cube root of the voting population.  The senator with highest voting power becomes the president. The member of legislative council with highest voting power becomes the chief legislator.  The triumvirate prime ministers are nominated by the senate and approved by the legislative council.
 
 # Planetary and Inter-Planetary Governments
 
