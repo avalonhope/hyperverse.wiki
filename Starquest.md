@@ -1,6 +1,6 @@
 # Starquest 
 
-Starquest is a multiuser text-based science fiction RPG being built on the Evennia platform.
+Starquest is a multiuser text-based science fiction RPG being built on the [Evennia](https://evennia.com) platform.
 
 ## Infinite Worlds
 
