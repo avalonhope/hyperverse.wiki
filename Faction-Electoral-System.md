@@ -1,5 +1,7 @@
 Faction members are organized into regions, countries, planets, systems and sectors.
 
+Guilds and clans are implemented as _subfactions_.
+
 # Regions
 
 A region can be a major city or a grouping of smaller towns and villages, in which the faction is dominant. The dominant faction is the one which claims the most locations within a region, country, planet, system or sector.
