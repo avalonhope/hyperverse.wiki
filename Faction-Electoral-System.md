@@ -2,7 +2,7 @@ Faction members are organized into regions, countries, planets, systems and sect
 
 # Regions
 
-A region can be a major city or a grouping of smaller towns and villages.
+A region can be a major city or a grouping of smaller towns and villages, in which the faction is dominant. The dominant faction is the one which claims the most locations within a region, country, planet, system or sector.
 
 The size of the regional council is 1 plus the cube root of the voting population, so for example a region with one million inhabitants would have 100 members of council. The voting system is similar to PR-STV without transfer of surplus votes. The candidates with least votes are successively excluded until, for example, 100 candidates remain. Each member of council has a voting power equal to the number of votes received. The member with highest voting power becomes the mayor.
 
