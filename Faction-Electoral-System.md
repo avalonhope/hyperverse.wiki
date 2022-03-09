@@ -26,3 +26,7 @@ Sector Parliaments are composed of three chambers, one elected by system parliam
 
 The Faction High Parliament is composed of three chambers, the Faction Senate is elected by sector parliaments, the Legislative Council by system parliaments and the Grand Assembly elected by planetary parliaments.  The size of each chamber is 0.001 percent of the cube root of the voting population. The Leader of the Faction Senate is the member with highest voting power, likewise the Chief Legislator and the President of the Assembly. 
 
+# Faction Leader
+
+The overall Faction Leader is directly elected.  This is implemented in the game by selecting the character with highest ___reputation___.
+
