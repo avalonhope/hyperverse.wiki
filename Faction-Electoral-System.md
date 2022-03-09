@@ -8,6 +8,8 @@ A region can be a major city or a grouping of smaller towns and villages, in whi
 
 The size of the regional council is 1 plus the cube root of the voting population, so for example a region with one million inhabitants would have 100 members of council. The voting system is similar to PR-STV without transfer of surplus votes. The candidates with least votes are successively excluded until, for example, 100 candidates remain. Each member of council has a voting power equal to the number of votes received. The member with highest voting power becomes the mayor.
 
+This will be implemented in the game by each character controlling a number of votes equivalent to their _reputation_ score.
+
 # Countries
 
 Country parliaments have two chambers.  The senate is elected by the regional councils and the legislative council is directly elected.  The size of each chamber is one tenth of the cube root of the voting population.  The senator with highest voting power becomes the president. The member of legislative council with highest voting power becomes the chief legislator.
