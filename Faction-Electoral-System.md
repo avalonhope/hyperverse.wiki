@@ -20,7 +20,7 @@ System Parliaments are composed of three chambers, one elected by regions, one e
 
 Sector Parliaments are composed of three chambers, one elected by system parliaments, one elected by country parliaments and one elected by planetary parliaments.  The size of each chamber is 0.01 percent of the cube root of the voting population.
 
-# Federation Government
+# Faction Government (Galactic and Inter-Galactic)
 
-The Federation High Parliament is composed of three chambers, the Federation Senate is elected by sector parliaments, the Legislative Council by system parliaments and the Grand Assembly elected by planetary parliaments.  The size of each chamber is 0.001 percent of the cube root of the voting population. The Leader of the Federation Senate is the member with highest voting power, likewise the Chief Legislator and the President of the Assembly. 
+The Faction High Parliament is composed of three chambers, the Faction Senate is elected by sector parliaments, the Legislative Council by system parliaments and the Grand Assembly elected by planetary parliaments.  The size of each chamber is 0.001 percent of the cube root of the voting population. The Leader of the Faction Senate is the member with highest voting power, likewise the Chief Legislator and the President of the Assembly. 
 
