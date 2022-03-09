@@ -1,3 +1,5 @@
+Faction members are organized into regions, countries, planets, systems and sectors.
+
 # Regions
 
 A region can be a major city or a grouping of smaller towns and villages.
