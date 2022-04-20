@@ -1,0 +1,1 @@
+The _**Ghost Corps**_ is the code name for the Surveillance wing of the **Federation Intelligence Agency**, _Foreign Intelligence Service_.  The name indices that the agents move silently and invisibly to gather the required information. 
